@@ -1,5 +1,7 @@
 # Ristorante Modello
 
+**Demo live:** https://ristorante-modello.vercel.app · **Repo:** https://github.com/bettosky09/ristorante-modello
+
 Sito vetrina riutilizzabile per ristoranti. **Contenuti e presentazione sono separati**: per un nuovo cliente si modificano solo i file in `src/content/` e le immagini, senza toccare i componenti.
 
 ## Struttura della home
