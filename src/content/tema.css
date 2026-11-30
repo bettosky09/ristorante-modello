@@ -1,0 +1,34 @@
+/* Tema del modello: Terracotta + Slate.
+   Per cambiare cliente: modificare qui i token, non i componenti. */
+
+:root {
+  --sfondo: #eef0ee;
+  --superficie: #ffffff;
+  --inchiostro: #18231f;
+  --testo-secondario: #4d5b56;
+  --linea: #c9d0cc;
+  --accento: #b0512c;
+  --accento-scuro: #8e3d1f;
+  --accento-contrasto: #ffffff;
+  --accento-testo: #8e3d1f;
+  --banda-scura: #1b2824;
+  --testo-su-banda: #f2f4f2;
+  --muted-su-banda: #b1bdb7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sfondo: #131c19;
+    --superficie: #1b2723;
+    --inchiostro: #eef2ef;
+    --testo-secondario: #b1bdb7;
+    --linea: #3a4a44;
+    --accento: #e2875d;
+    --accento-scuro: #f0a077;
+    --accento-contrasto: #1a110c;
+    --accento-testo: #f0a077;
+    --banda-scura: #0e1614;
+    --testo-su-banda: #eef2ef;
+    --muted-su-banda: #b1bdb7;
+  }
+}

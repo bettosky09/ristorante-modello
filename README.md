@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ristorante Modello
 
-## Getting Started
+Sito vetrina riutilizzabile per ristoranti. **Contenuti e presentazione sono separati**: per un nuovo cliente si modificano solo i file in `src/content/` e le immagini, senza toccare i componenti.
 
-First, run the development server:
+## Struttura della home
+
+La home è un’unica esperienza di scroll, nell’ordine:
+
+1. Hero a tutto schermo con foto del ristorante e due CTA (`Prenota un tavolo` → telefono, `Vedi il Menu` → `/menu`);
+2. Menu;
+3. Contatti e dove siamo;
+4. Chi siamo;
+5. Footer.
+
+Le pagine dedicate sono `/menu`, `/contatti` e `/chi-siamo`. La navigazione dell’header riporta sempre alle sezioni della home.
+
+## Cosa cambiare per un nuovo cliente
+
+| File | Cosa contiene |
+|---|---|
+| `src/content/ristorante.ts` | Nome, monogramma, claim, telefono, email, indirizzo, mappa, orari, parcheggio, mezzi pubblici, storia, territorio, note demo |
+| `src/content/menu.ts` | Categorie, piatti, prezzi, allergeni e opzioni alimentari |
+| `src/content/immagini.ts` | URL delle foto e testi alternativi |
+| `src/content/tema.css` | Colori (token CSS), quindi logo e identità visiva |
+
+Il marchio temporaneo è un monogramma testuale (`ristorante.monogramma`): sostituirlo con il logo del cliente quando disponibile.
+
+Le CTA usano sempre la stessa etichetta, definita in `src/lib/navigazione.ts`: `Prenota un tavolo` (telefono) e `Vedi il Menu` (pagina menu). Il modulo di contatto non c’è: contatti solo via telefono ed email, come richiesto.
+
+## Comandi
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # sviluppo
+npm run build    # build di produzione
+npm run lint     # controllo codice
+npm run start    # serve la build di produzione
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Note
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind 4, Phosphor Icons (entry `ssr` nei componenti server).
+- Nomi, recapiti, indirizzi, orari, prezzi e storia sono **contenuti dimostrativi** e dichiarati come tali nel sito.
+- Fotografie: Unsplash, hotlinkate e sostituibili. Aggiornare `src/content/immagini.ts` con le foto reali del cliente.
+- Mappa: iframe pubblico di Google Maps, senza API key. Il pulsante “Apri le indicazioni” apre il navigatore su smartphone.
+- SEO tecnica non ancora trattata: sono presenti solo titoli e descrizioni di base.
