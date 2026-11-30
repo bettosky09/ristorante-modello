@@ -6,24 +6,19 @@ export const ctaPrenota = {
   href: ristorante.telefonoHref,
 } as const;
 
-/** Etichetta unica per l'intenzione "menu", usata in tutto il sito. */
+/** Etichetta unica per l'intenzione "menu": scroll alla sezione nella home. */
 export const ctaMenu = {
   etichetta: "Vedi il Menu",
-  href: "/menu",
+  href: "/#menu",
 } as const;
 
 /**
- * La home è un'unica esperienza di scroll: le voci di navigazione portano
- * alle sezioni della home da qualsiasi pagina.
+ * La home è l'unica pagina: ogni voce di navigazione porta alla sua sezione
+ * tramite scroll, senza aprire pagine dedicate.
  */
 export const navigazione = [
   { etichetta: "Menu", href: "/#menu" },
-  { etichetta: "Contatti e dove siamo", href: "/#contatti" },
+  { etichetta: "Contatti", href: "/#contatti" },
+  { etichetta: "Dove siamo", href: "/#dove-siamo" },
   { etichetta: "Chi siamo", href: "/#chi-siamo" },
-] as const;
-
-export const collegamentiPagina = [
-  { etichetta: "Menu completo", href: "/menu" },
-  { etichetta: "Contatti e dove siamo", href: "/contatti" },
-  { etichetta: "La nostra storia", href: "/chi-siamo" },
 ] as const;

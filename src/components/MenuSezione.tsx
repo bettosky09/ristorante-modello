@@ -2,15 +2,7 @@ import Image from "next/image";
 import { menu, legendaOpzioni, type VoiceMenu } from "@/content/menu";
 import { immagini } from "@/content/immagini";
 import { ristorante } from "@/content/ristorante";
-import { ctaMenu } from "@/lib/navigazione";
-import Link from "next/link";
 import { CtaPrenota } from "./CtaPrenota";
-
-type Props = {
-  id?: string;
-  titolo?: string;
-  mostraLinkMenu?: boolean;
-};
 
 function Voce({ voce }: { voce: VoiceMenu }) {
   return (
@@ -42,18 +34,14 @@ function Voce({ voce }: { voce: VoiceMenu }) {
   );
 }
 
-export function MenuSezione({
-  id,
-  titolo = "Il menu",
-  mostraLinkMenu = true,
-}: Props) {
+export function MenuSezione() {
   return (
-    <section id={id} className="bg-sfondo py-20 md:py-28">
+    <section id="menu" className="bg-sfondo py-20 md:py-28">
       <div className="contenitore">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-center">
           <div>
             <h2 className="font-display text-4xl leading-tight tracking-tight md:text-5xl">
-              {titolo}
+              Il menu
             </h2>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted">
               Piatti semplici, ingredienti riconoscibili e prezzi chiari.
@@ -61,16 +49,8 @@ export function MenuSezione({
               allergeni, opzioni vegetariane, vegane e senza glutine.
             </p>
             <p className="testo-demo mt-4 max-w-xl">{ristorante.notaDemoMenu}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8">
               <CtaPrenota classe="px-6" />
-              {mostraLinkMenu ? (
-                <Link
-                  href={ctaMenu.href}
-                  className="btn btn-secondario px-6 text-inchiostro"
-                >
-                  {ctaMenu.etichetta}
-                </Link>
-              ) : null}
             </div>
           </div>
 

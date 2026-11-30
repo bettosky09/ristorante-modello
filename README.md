@@ -6,15 +6,16 @@ Sito vetrina riutilizzabile per ristoranti. **Contenuti e presentazione sono sep
 
 ## Struttura della home
 
-La home è un’unica esperienza di scroll, nell’ordine:
+La home è l’unica pagina del sito: ogni link punta a una sezione con id e fa scorrere la pagina, senza aprire pagine dedicate. Ordine:
 
-1. Hero a tutto schermo con foto del ristorante e due CTA (`Prenota un tavolo` → telefono, `Vedi il Menu` → `/menu`);
-2. Menu;
-3. Contatti e dove siamo;
-4. Chi siamo;
-5. Footer.
+1. Hero a tutto schermo con foto del ristorante e due CTA (`Prenota un tavolo` → telefono, `Vedi il Menu` → `/#menu`);
+2. Menu (`#menu`);
+3. Contatti (`#contatti`): telefono, email e orari;
+4. Dove siamo (`#dove-siamo`): indirizzo, mappa, parcheggio e mezzi pubblici;
+5. Chi siamo (`#chi-siamo`);
+6. Footer.
 
-Le pagine dedicate sono `/menu`, `/contatti` e `/chi-siamo`. La navigazione dell’header riporta sempre alle sezioni della home.
+Non esistono pagine `/menu`, `/contatti` o `/chi-siamo`: header e footer usano solo gli anchor della home.
 
 ## Cosa cambiare per un nuovo cliente
 
@@ -27,7 +28,7 @@ Le pagine dedicate sono `/menu`, `/contatti` e `/chi-siamo`. La navigazione dell
 
 Il marchio temporaneo è un monogramma testuale (`ristorante.monogramma`): sostituirlo con il logo del cliente quando disponibile.
 
-Le CTA usano sempre la stessa etichetta, definita in `src/lib/navigazione.ts`: `Prenota un tavolo` (telefono) e `Vedi il Menu` (pagina menu). Il modulo di contatto non c’è: contatti solo via telefono ed email, come richiesto.
+Le CTA usano sempre la stessa etichetta, definita in `src/lib/navigazione.ts`: `Prenota un tavolo` (telefono) e `Vedi il Menu` (scroll alla sezione menu). Il modulo di contatto non c’è: contatti solo via telefono ed email, come richiesto.
 
 ## Comandi
 

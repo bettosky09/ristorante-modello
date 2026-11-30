@@ -1,18 +1,21 @@
 import { Hero } from "@/components/Hero";
 import { MenuSezione } from "@/components/MenuSezione";
 import { ContattiSezione } from "@/components/ContattiSezione";
+import { DoveSiamoSezione } from "@/components/DoveSiamoSezione";
 import { ChiSiamoSezione } from "@/components/ChiSiamoSezione";
 
 /**
- * Home = un'unica esperienza di scroll.
- * Ordine: Hero → Menu → Contatti e dove siamo → Chi siamo → Footer (nel layout).
+ * Home = unica pagina del sito. Ogni link punta a una sezione con id,
+ * così la navigazione avviene tramite scroll.
+ * Ordine: Hero → Menu → Contatti → Dove siamo → Chi siamo → Footer.
  */
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <MenuSezione id="menu" />
-      <ContattiSezione id="contatti" />
+      <MenuSezione />
+      <ContattiSezione />
+      <DoveSiamoSezione />
       <ChiSiamoSezione id="chi-siamo" />
     </>
   );

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ristorante } from "@/content/ristorante";
-import { collegamentiPagina } from "@/lib/navigazione";
+import { navigazione } from "@/lib/navigazione";
 import { CtaPrenota } from "./CtaPrenota";
 
 export function Footer() {
@@ -25,7 +25,7 @@ export function Footer() {
               Esplora
             </p>
             <ul className="mt-5 space-y-3 text-sm">
-              {collegamentiPagina.map((voce) => (
+              {navigazione.map((voce) => (
                 <li key={voce.href}>
                   <Link
                     href={voce.href}
