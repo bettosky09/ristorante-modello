@@ -1,8 +1,10 @@
-/* Tema del modello: Brutalism editoriale — Rosso / Oro.
+/* Tema del modello: Brutalism editoriale — Rosso / Oro, solo chiaro.
    Direzione generata con ui-ux-pro-max il 2026-11-30 (variance 8, motion 2, density 3).
+   Su richiesta dell'utente non esiste variante dark: il sito resta chiaro sempre.
    Per cambiare cliente: modificare qui i token, non i componenti. */
 
 :root {
+  color-scheme: light;
   --sfondo: #fef2f2;
   --superficie: #ffffff;
   --inchiostro: #450a0a;
@@ -16,22 +18,4 @@
   --testo-su-banda: #fef2f2;
   --muted-su-banda: #fca5a5;
   --ombra-dura: #dc2626;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --sfondo: #180606;
-    --superficie: #2a0e0e;
-    --inchiostro: #fef2f2;
-    --testo-secondario: #fca5a5;
-    --linea: #f87171;
-    --accento: #f87171;
-    --accento-scuro: #fca5a5;
-    --accento-contrasto: #0f172a;
-    --accento-testo: #fbbf24;
-    --banda-scura: #0a0303;
-    --testo-su-banda: #fef2f2;
-    --muted-su-banda: #fca5a5;
-    --ombra-dura: #f87171;
-  }
 }

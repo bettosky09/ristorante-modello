@@ -19,7 +19,7 @@ Non esistono pagine `/menu`, `/contatti` o `/chi-siamo`: header e footer usano s
 
 ## Design
 
-Direzione **Brutalism editoriale** generata con la skill `ui-ux-pro-max` (variance 8, motion 2, density 3): palette rosso `#DC2626` + oro caldo `#A16207` su fondo `#FEF2F2`, titoli in **Playfair Display SC** (small-caps da menu) e testo in **Karla**. Bordi netti, ombre piene sui pulsanti primari, focus molto visibile e supporto light/dark. Tutti i contrasti testo/sfondo sono ≥ 4,5:1.
+Direzione **Brutalism editoriale** generata con la skill `ui-ux-pro-max` (variance 8, motion 2, density 3): palette rosso `#DC2626` + oro caldo `#A16207` su fondo `#FEF2F2`, titoli in **Playfair Display SC** (small-caps da menu) e testo in **Karla**. Bordi netti, ombre piene sui pulsanti primari, focus molto visibile. **Tema chiaro fisso**: non c'è variante dark e il sito resta chiaro anche se il visitatore ha il sistema in modalità scura. Tutti i contrasti testo/sfondo sono ≥ 4,5:1.
 
 I colori stanno nei token di `src/content/tema.css`; i font si configurano in `src/app/layout.tsx` tramite `next/font/google`. Per un nuovo cliente si possono cambiare entrambi senza riscrivere i componenti.
 
@@ -30,7 +30,7 @@ I colori stanno nei token di `src/content/tema.css`; i font si configurano in `s
 | `src/content/ristorante.ts` | Nome, monogramma, claim, telefono, email, indirizzo, mappa, orari, parcheggio, mezzi pubblici, storia, territorio, note demo |
 | `src/content/menu.ts` | Categorie, piatti, prezzi, allergeni e opzioni alimentari |
 | `src/content/immagini.ts` | URL delle foto e testi alternativi |
-| `src/content/tema.css` | Colori (token CSS light/dark), quindi identità visiva |
+| `src/content/tema.css` | Colori (token CSS, tema chiaro), quindi identità visiva |
 | `src/app/layout.tsx` | Font del sito (`next/font/google`) e metadati di base |
 
 Il marchio temporaneo è un monogramma testuale (`ristorante.monogramma`): sostituirlo con il logo del cliente quando disponibile.
