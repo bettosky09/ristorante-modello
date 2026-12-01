@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
-import { DM_Sans, Outfit } from "next/font/google";
+import { Karla, Playfair_Display_SC } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ristorante } from "@/content/ristorante";
 
-const display = Outfit({
+// Playfair Display SC: titoli small-caps da menu editoriale (solo 400/700 disponibili).
+const display = Playfair_Display_SC({
   variable: "--font-display",
+  weight: ["400", "700"],
   subsets: ["latin"],
   display: "swap",
 });
 
-const corpo = DM_Sans({
+const corpo = Karla({
   variable: "--font-body",
   subsets: ["latin"],
   display: "swap",

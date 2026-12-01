@@ -1,34 +1,37 @@
-/* Tema del modello: Terracotta + Slate.
+/* Tema del modello: Brutalism editoriale — Rosso / Oro.
+   Direzione generata con ui-ux-pro-max il 2026-11-30 (variance 8, motion 2, density 3).
    Per cambiare cliente: modificare qui i token, non i componenti. */
 
 :root {
-  --sfondo: #eef0ee;
+  --sfondo: #fef2f2;
   --superficie: #ffffff;
-  --inchiostro: #18231f;
-  --testo-secondario: #4d5b56;
-  --linea: #c9d0cc;
-  --accento: #b0512c;
-  --accento-scuro: #8e3d1f;
+  --inchiostro: #450a0a;
+  --testo-secondario: #475569;
+  --linea: #dc2626;
+  --accento: #dc2626;
+  --accento-scuro: #b91c1c;
   --accento-contrasto: #ffffff;
-  --accento-testo: #8e3d1f;
-  --banda-scura: #1b2824;
-  --testo-su-banda: #f2f4f2;
-  --muted-su-banda: #b1bdb7;
+  --accento-testo: #a16207;
+  --banda-scura: #450a0a;
+  --testo-su-banda: #fef2f2;
+  --muted-su-banda: #fca5a5;
+  --ombra-dura: #dc2626;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --sfondo: #131c19;
-    --superficie: #1b2723;
-    --inchiostro: #eef2ef;
-    --testo-secondario: #b1bdb7;
-    --linea: #3a4a44;
-    --accento: #e2875d;
-    --accento-scuro: #f0a077;
-    --accento-contrasto: #1a110c;
-    --accento-testo: #f0a077;
-    --banda-scura: #0e1614;
-    --testo-su-banda: #eef2ef;
-    --muted-su-banda: #b1bdb7;
+    --sfondo: #180606;
+    --superficie: #2a0e0e;
+    --inchiostro: #fef2f2;
+    --testo-secondario: #fca5a5;
+    --linea: #f87171;
+    --accento: #f87171;
+    --accento-scuro: #fca5a5;
+    --accento-contrasto: #0f172a;
+    --accento-testo: #fbbf24;
+    --banda-scura: #0a0303;
+    --testo-su-banda: #fef2f2;
+    --muted-su-banda: #fca5a5;
+    --ombra-dura: #f87171;
   }
 }

@@ -20,10 +20,7 @@ export function Hero() {
         sizes="100vw"
         className="object-cover"
       />
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-black/20"
-      />
+      <div aria-hidden="true" className="sovrapposizione-hero absolute inset-0" />
 
       <div className="contenitore relative z-10 flex min-h-[100dvh] flex-col justify-center pb-24 pt-24">
         <div className="max-w-2xl text-su-banda">
@@ -49,7 +46,7 @@ export function Hero() {
       <a
         href="#menu"
         aria-label="Scorri al menu"
-        className="absolute bottom-6 left-1/2 z-10 grid size-11 -translate-x-1/2 place-items-center rounded-full border border-white/50 text-white transition-colors hover:bg-white/15"
+        className="absolute bottom-6 left-1/2 z-10 grid size-11 -translate-x-1/2 place-items-center border-2 border-current text-su-banda transition-colors hover:border-accento hover:bg-accento hover:text-accento-contrasto"
       >
         <CaretDown size={22} aria-hidden="true" />
       </a>

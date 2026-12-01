@@ -8,6 +8,7 @@
   --color-muted: var(--testo-secondario);
   --color-linea: var(--linea);
   --color-accento: var(--accento);
+  --color-accento-contrasto: var(--accento-contrasto);
   --color-accento-scuro: var(--accento-scuro);
   --color-accento-testo: var(--accento-testo);
   --color-banda: var(--banda-scura);
@@ -34,8 +35,18 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accento-scuro);
-  outline-offset: 3px;
+  outline: 3px solid var(--accento);
+  outline-offset: 2px;
+}
+
+/* Overlay dell'hero: inchiostro rosso invece del nero neutro. */
+.sovrapposizione-hero {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--banda-scura) 92%, transparent) 0%,
+    color-mix(in srgb, var(--banda-scura) 62%, transparent) 55%,
+    color-mix(in srgb, var(--banda-scura) 15%, transparent) 100%
+  );
 }
 
 .contenitore {
@@ -78,14 +89,23 @@ body {
   background: var(--accento);
   color: var(--accento-contrasto);
   border-color: var(--accento);
+  box-shadow: 4px 4px 0 var(--ombra-dura);
 }
 
 .btn-primario:hover {
   background: var(--accento-scuro);
   border-color: var(--accento-scuro);
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ombra-dura);
+}
+
+.btn-primario:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
 }
 
 .btn-secondario {
+  border-width: 2px;
   border-color: currentColor;
   color: inherit;
   background: transparent;
@@ -105,8 +125,10 @@ body {
 }
 
 .occhiello {
+  border-left: 3px solid var(--accento);
+  padding-left: 0.65rem;
   font-size: 0.7rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--accento-testo);
@@ -143,7 +165,7 @@ body {
 }
 
 .riquadro-mappa {
-  border: 1px solid var(--linea);
+  border: 2px solid var(--linea);
   background: var(--superficie);
   overflow: hidden;
 }

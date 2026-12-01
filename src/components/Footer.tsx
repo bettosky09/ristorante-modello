@@ -29,7 +29,7 @@ export function Footer() {
                 <li key={voce.href}>
                   <Link
                     href={voce.href}
-                    className="transition-colors hover:text-accento-scuro"
+                    className="transition-colors hover:underline hover:decoration-2 hover:underline-offset-4"
                   >
                     {voce.etichetta}
                   </Link>
@@ -47,7 +47,7 @@ export function Footer() {
               <p>
                 <a
                   href={ristorante.telefonoHref}
-                  className="transition-colors hover:text-accento-scuro"
+                  className="transition-colors hover:underline hover:decoration-2 hover:underline-offset-4"
                 >
                   {ristorante.telefono}
                 </a>
@@ -55,7 +55,7 @@ export function Footer() {
               <p>
                 <a
                   href={`mailto:${ristorante.email}`}
-                  className="transition-colors hover:text-accento-scuro"
+                  className="transition-colors hover:underline hover:decoration-2 hover:underline-offset-4"
                 >
                   {ristorante.email}
                 </a>
