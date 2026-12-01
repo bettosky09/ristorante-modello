@@ -1,25 +1,25 @@
-/* Tema del modello: editorial grafico — Bianco / Nero / Cobalto, solo chiaro.
-   Redesign completo del 2026-12-01: l'utente ha scelto la direzione "cobalto su bianco"
-   tra quattro proposte. Applicata la skill design-taste-frontend: un solo accento
-   (#1D4ED8), neutrali freddi, sans display (Geist) + mono (Geist Mono),
-   nessun tono caldo: via oro, oliva, rosso e carta vinaccia.
-   Dials: variance 7 / motion 3 / density 3. Forme: solo spigoli vivi (radius 0).
+/* Tema del modello: trattoria calorosa — carta, espresso e wine, solo chiaro.
+   Richiesta dell'utente (2026-12-01): "meno stile startup moderna, più accogliente
+   come deve essere un ristorante", solo design. Dials ui-ux-pro-max:
+   variance 3 / motion 2 / density 3. Niente font mono, quadrati cobalto o spigoli
+   vivi: serif umana (Fraunces), sans humanist (Karla), angoli arrotondati,
+   ombre morbide e fotografia protagonista.
    Su richiesta dell'utente non esiste variante dark: il sito resta chiaro sempre.
    Per cambiare cliente: modificare qui i token, non i componenti. */
 
 :root {
   color-scheme: light;
-  --sfondo: #ffffff;
-  --superficie: #f4f6fa;
-  --inchiostro: #101828;
-  --testo-secondario: #475467;
-  --linea: #d0d5dd;
-  --accento: #1d4ed8;
-  --accento-scuro: #1e40af;
-  --accento-tenue: #eef2ff;
+  --sfondo: #f8f4ec;
+  --superficie: #ffffff;
+  --inchiostro: #33291f;
+  --testo-secondario: #6e6255;
+  --linea: #e3d8c8;
+  --accento: #8e3b46;
+  --accento-scuro: #6f2c35;
+  --accento-tenue: #f7e9e8;
   --accento-contrasto: #ffffff;
-  --accento-testo: #1d4ed8;
-  --banda-scura: #101828;
-  --testo-su-banda: #ffffff;
-  --muted-su-banda: #c4cbd8;
+  --accento-testo: #8e3b46;
+  --banda-scura: #33291f;
+  --testo-su-banda: #f8f4ec;
+  --muted-su-banda: #d8ccbc;
 }

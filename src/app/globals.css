@@ -25,18 +25,17 @@ html {
 body {
   background: var(--sfondo);
   color: var(--inchiostro);
-  font-family: var(--font-geist), system-ui, sans-serif;
+  font-family: var(--font-karla), system-ui, sans-serif;
 }
 
 /* Classi font esplicite: @theme inline di Tailwind v4 riscrive i token --font-*
    in modo autoreferenziale quando il valore è una variabile next/font. */
-.font-display,
-.font-body {
-  font-family: var(--font-geist), system-ui, sans-serif;
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
 }
 
-.font-mono {
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
+.font-body {
+  font-family: var(--font-karla), system-ui, sans-serif;
 }
 
 ::selection {
@@ -50,24 +49,24 @@ body {
 }
 
 .contenitore {
-  width: min(100% - 2rem, 84rem);
+  width: min(100% - 2rem, 80rem);
   margin-inline: auto;
 }
 
 @media (min-width: 768px) {
   .contenitore {
-    width: min(100% - 4rem, 84rem);
+    width: min(100% - 4rem, 80rem);
   }
 }
 
-/* Etichetta mono: quadrato cobalto + testo maiuscolo. Niente bordi a sinistra. */
+/* Occhiello: riga sottile al posto del quadrato, carattere umano maiuscolo. */
 .occhiello {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
-  font-size: 0.7rem;
-  font-weight: 500;
+  gap: 0.7rem;
+  font-family: var(--font-karla), system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.16em;
   line-height: 1.4;
   text-transform: uppercase;
@@ -77,126 +76,142 @@ body {
 .occhiello::before {
   content: "";
   flex: none;
-  width: 0.5rem;
-  height: 0.5rem;
+  width: 1.6rem;
+  height: 1px;
   background: currentColor;
 }
 
 .btn {
   display: inline-flex;
-  min-height: 44px;
+  min-height: 46px;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  padding: 0.7rem 1.25rem;
+  gap: 0.6rem;
+  padding: 0.75rem 1.5rem;
   border: 1px solid transparent;
-  border-radius: 0;
-  font-size: 0.875rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
   font-weight: 600;
   line-height: 1.2;
   text-decoration: none;
   white-space: nowrap;
   transition:
-    background-color 160ms ease,
-    border-color 160ms ease,
-    color 160ms ease,
-    transform 160ms ease;
+    background-color 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    color 220ms ease,
+    transform 220ms ease;
 }
 
 .btn:active {
-  transform: translateY(1px);
+  transform: translateY(0);
 }
 
-/* Pulsanti piatti: nessuna ombra brutale, solo inversione cromatica. */
 .btn-primario {
   background: var(--accento);
   border-color: var(--accento);
   color: var(--accento-contrasto);
+  box-shadow: 0 8px 20px rgb(51 41 31 / 14%);
 }
 
 .btn-primario:hover {
   background: var(--accento-scuro);
   border-color: var(--accento-scuro);
-  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgb(51 41 31 / 20%);
+  transform: translateY(-2px);
 }
 
 .btn-secondario {
-  background: transparent;
-  border-color: var(--inchiostro);
+  background: var(--superficie);
+  border-color: var(--linea);
   color: var(--inchiostro);
+  box-shadow: 0 5px 14px rgb(51 41 31 / 7%);
 }
 
 .btn-secondario:hover {
-  background: var(--inchiostro);
-  color: var(--sfondo);
+  border-color: var(--accento);
+  color: var(--accento-testo);
+  transform: translateY(-2px);
 }
 
 .btn-su-banda {
-  border-color: var(--testo-su-banda);
+  background: transparent;
+  border-color: rgb(248 244 236 / 55%);
   color: var(--testo-su-banda);
+  box-shadow: none;
 }
 
 .btn-su-banda:hover {
   background: var(--testo-su-banda);
+  border-color: var(--testo-su-banda);
   color: var(--banda-scura);
 }
 
 .btn-su-accento {
-  background: var(--accento-contrasto);
-  border-color: var(--accento-contrasto);
+  background: var(--testo-su-banda);
+  border-color: var(--testo-su-banda);
   color: var(--accento);
 }
 
 .btn-su-accento:hover {
   background: var(--banda-scura);
   border-color: var(--banda-scura);
-  color: var(--sfondo);
+  color: var(--testo-su-banda);
 }
 
 .sovrapposizione-hero {
   background: linear-gradient(
     180deg,
-    color-mix(in srgb, var(--banda-scura) 8%, transparent) 0%,
-    color-mix(in srgb, var(--banda-scura) 45%, transparent) 100%
+    rgb(51 41 31 / 0%) 45%,
+    rgb(51 41 31 / 42%) 100%
   );
 }
 
 .numero {
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-size: 1rem;
+  font-style: italic;
   color: var(--accento);
 }
 
 .testo-demo {
-  font-size: 0.75rem;
-  line-height: 1.5;
+  font-size: 0.78rem;
+  line-height: 1.6;
   color: var(--testo-secondario);
 }
 
 .etichetta-menu {
   display: inline-flex;
   align-items: center;
-  padding: 0.2rem 0.45rem;
+  padding: 0.28rem 0.7rem;
   border: 1px solid var(--linea);
-  background: var(--sfondo);
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
-  font-size: 0.66rem;
-  letter-spacing: 0.02em;
+  border-radius: 999px;
+  background: var(--superficie);
+  font-family: var(--font-karla), system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
   color: var(--testo-secondario);
   white-space: nowrap;
 }
 
 .etichetta-menu--opzione {
-  border-color: var(--accento);
+  border-color: transparent;
   background: var(--accento-tenue);
   color: var(--accento-testo);
 }
 
+.pannello {
+  border: 1px solid var(--linea);
+  border-radius: 20px;
+  background: var(--superficie);
+  box-shadow: 0 12px 34px rgb(51 41 31 / 6%);
+}
+
 .riquadro-mappa {
   border: 1px solid var(--linea);
+  border-radius: 20px;
   background: var(--superficie);
+  box-shadow: 0 12px 34px rgb(51 41 31 / 6%);
   overflow: hidden;
 }
 
@@ -214,5 +229,9 @@ body {
 
   .btn {
     transition: none;
+  }
+
+  .btn:hover {
+    transform: none;
   }
 }

@@ -8,17 +8,17 @@ function Voce({ voce }: { voce: VoiceMenu }) {
   return (
     <li className="py-5">
       <div className="flex items-baseline justify-between gap-4">
-        <h4 className="font-display text-lg font-semibold tracking-tight">
+        <h4 className="font-display text-lg font-semibold md:text-xl">
           {voce.nome}
         </h4>
-        <span className="shrink-0 font-mono text-sm font-semibold text-[var(--accento)]">
+        <span className="shrink-0 font-display text-lg font-semibold text-[var(--accento)]">
           {voce.prezzo}
         </span>
       </div>
-      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+      <p className="mt-2 max-w-2xl font-body text-sm leading-relaxed text-muted">
         {voce.descrizione}
       </p>
-      <div className="mt-3 flex flex-wrap items-center gap-2 font-mono text-[0.68rem] text-muted">
+      <div className="mt-3 flex flex-wrap items-center gap-2 font-body text-xs text-muted">
         <span>
           Allergeni: {voce.allergeni.length ? voce.allergeni.join(", ") : "nessuno tra i principali"}
         </span>
@@ -32,48 +32,46 @@ function Voce({ voce }: { voce: VoiceMenu }) {
   );
 }
 
-/** Menu: indice in alto, categorie numerate a sinistra, foto e legenda a destra. */
+/** Menu: testata centrale, categorie in pannelli morbidi, foto e legenda a lato. */
 export function MenuSezione() {
   return (
     <section id="menu" className="border-b border-linea bg-sfondo py-20 md:py-28">
       <div className="contenitore">
-        <div className="flex flex-wrap items-end justify-between gap-6 border-b border-linea pb-6">
-          <div>
-            <p className="occhiello">01 / Carta</p>
-            <h2 className="mt-4 font-display text-5xl font-semibold tracking-[-0.05em] md:text-7xl">
-              Il menu
-            </h2>
-          </div>
-          <span className="font-mono text-xs uppercase tracking-[0.12em] text-muted">
+        <div className="text-center">
+          <p className="occhiello justify-center">01 / Carta</p>
+          <h2 className="mt-4 font-display text-5xl leading-tight md:text-6xl">
+            Il menu
+          </h2>
+          <p className="mt-3 font-body text-sm italic text-muted">
             Aggiornato ogni stagione
-          </span>
+          </p>
         </div>
 
-        <div className="mt-6 flex flex-wrap gap-x-7 gap-y-2 font-mono text-[0.68rem] uppercase tracking-[0.1em] text-muted">
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-body text-sm text-muted">
           {menu.map((categoria, indice) => (
-            <span key={categoria.nome}>
+            <span key={categoria.nome} className="whitespace-nowrap">
               {String(indice + 1).padStart(2, "0")} {categoria.nome}
             </span>
           ))}
         </div>
 
-        <div className="mt-12 grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-16">
-          <div className="space-y-14">
+        <div className="mt-12 grid gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
+          <div className="space-y-8">
             {menu.map((categoria, indice) => (
-              <div key={categoria.nome}>
-                <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 border-b-[3px] border-b-[var(--accento)] pb-3">
+              <div key={categoria.nome} className="pannello p-6 md:p-8">
+                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-linea pb-3">
                   <span className="numero">
                     {String(indice + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="font-display text-2xl font-semibold tracking-tight md:text-3xl">
+                  <h3 className="font-display text-2xl font-semibold md:text-3xl">
                     {categoria.nome}
                   </h3>
-                  <span className="ml-auto font-mono text-[0.68rem] uppercase tracking-[0.1em] text-muted">
+                  <span className="ml-auto font-body text-xs text-muted">
                     {categoria.voci.length} piatti
                   </span>
                 </div>
                 {categoria.nota ? (
-                  <p className="mt-3 text-xs leading-relaxed text-muted">
+                  <p className="mt-3 font-body text-xs leading-relaxed text-muted">
                     {categoria.nota}
                   </p>
                 ) : null}
@@ -87,16 +85,18 @@ export function MenuSezione() {
           </div>
 
           <aside className="lg:sticky lg:top-24">
-            <div className="relative aspect-[4/5] overflow-hidden border border-linea bg-superficie">
-              <Image
-                src={immagini.piatto.src}
-                alt={immagini.piatto.alt}
-                fill
-                sizes="(max-width: 1024px) 100vw, 38vw"
-                className="object-cover"
-              />
+            <div className="pannello overflow-hidden">
+              <div className="relative aspect-[4/5]">
+                <Image
+                  src={immagini.piatto.src}
+                  alt={immagini.piatto.alt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 38vw"
+                  className="object-cover"
+                />
+              </div>
             </div>
-            <p className="mt-5 text-sm leading-relaxed text-muted">
+            <p className="mt-5 font-body text-sm leading-relaxed text-muted">
               Piatti semplici, ingredienti riconoscibili e prezzi chiari. Trovi
               qui le categorie principali e le indicazioni per allergeni,
               opzioni vegetariane, vegane e senza glutine.
@@ -108,8 +108,8 @@ export function MenuSezione() {
           </aside>
         </div>
 
-        <div className="mt-14 border border-linea bg-superficie p-5">
-          <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-muted">
+        <div className="pannello mt-12 p-6">
+          <p className="font-body text-xs font-semibold text-[var(--accento)]">
             Legenda
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
@@ -119,7 +119,7 @@ export function MenuSezione() {
               </span>
             ))}
           </div>
-          <p className="mt-3 text-xs text-muted">
+          <p className="mt-3 font-body text-xs text-muted">
             Gli allergeni sono indicati sotto ogni piatto.
           </p>
         </div>
