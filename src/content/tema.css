@@ -1,21 +1,23 @@
-/* Tema del modello: Brutalism editoriale — Rosso / Oro, solo chiaro.
-   Direzione generata con ui-ux-pro-max il 2026-11-30 (variance 8, motion 2, density 3).
+/* Tema del modello: Brutalism editoriale — Mattone / Oliva, solo chiaro.
+   Direzione ui-ux-pro-max (variance 8, motion 2, density 3), calibrata con design-taste-frontend:
+   un solo accento (mattone #DC2626), secondo colore oliva profondo #3F6212
+   invece dell'oro/brass, fondo carta neutra e inchiostro vinaccia.
    Su richiesta dell'utente non esiste variante dark: il sito resta chiaro sempre.
    Per cambiare cliente: modificare qui i token, non i componenti. */
 
 :root {
   color-scheme: light;
-  --sfondo: #fef2f2;
+  --sfondo: #fbfbf7;
   --superficie: #ffffff;
-  --inchiostro: #450a0a;
-  --testo-secondario: #475569;
+  --inchiostro: #3f1414;
+  --testo-secondario: #6b4a4a;
   --linea: #dc2626;
   --accento: #dc2626;
   --accento-scuro: #b91c1c;
   --accento-contrasto: #ffffff;
-  --accento-testo: #a16207;
-  --banda-scura: #450a0a;
-  --testo-su-banda: #fef2f2;
-  --muted-su-banda: #fca5a5;
+  --accento-testo: #3f6212;
+  --banda-scura: #3f1414;
+  --testo-su-banda: #fbfbf7;
+  --muted-su-banda: #e7c9c9;
   --ombra-dura: #dc2626;
 }
