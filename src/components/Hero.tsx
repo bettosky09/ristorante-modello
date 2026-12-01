@@ -1,55 +1,47 @@
 import Image from "next/image";
 import Link from "next/link";
-import { CaretDown } from "@phosphor-icons/react/ssr";
 import { ristorante } from "@/content/ristorante";
 import { immagini } from "@/content/immagini";
 import { ctaMenu } from "@/lib/navigazione";
 import { CtaPrenota } from "./CtaPrenota";
 
+/** Hero a due colonne: testo a sinistra, fotografia a destra. Niente overlay scuro. */
 export function Hero() {
   return (
-    <section
-      id="home"
-      className="relative isolate min-h-[100dvh] overflow-hidden bg-banda"
-    >
-      <Image
-        src={immagini.hero.src}
-        alt={immagini.hero.alt}
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover"
-      />
-      <div aria-hidden="true" className="sovrapposizione-hero absolute inset-0" />
-
-      <div className="contenitore relative z-10 flex min-h-[100dvh] flex-col justify-center pb-24 pt-24">
-        <div className="max-w-2xl text-su-banda">
+    <section id="home" className="border-b border-linea bg-sfondo">
+      <div className="contenitore grid min-h-[100dvh] gap-10 py-16 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-center lg:gap-14 lg:py-12">
+        <div className="max-w-2xl">
           <p className="occhiello">{ristorante.eyebrow}</p>
-          <h1 className="mt-5 font-display text-5xl leading-[1.06] tracking-tight md:text-7xl">
+          <h1 className="mt-6 font-display text-[clamp(2.75rem,6.5vw,5.25rem)] font-semibold leading-[0.96] tracking-[-0.05em]">
             {ristorante.titoloHero}
           </h1>
-          <p className="mt-5 max-w-xl text-base leading-relaxed opacity-90 md:text-lg">
+          <div aria-hidden="true" className="mt-8 h-[3px] w-20 bg-[var(--accento)]" />
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
             {ristorante.sottotitoloHero}
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="mt-9 flex flex-wrap gap-3">
             <CtaPrenota classe="px-6" />
-            <Link
-              href={ctaMenu.href}
-              className="btn btn-secondario btn-su-banda px-6"
-            >
+            <Link href={ctaMenu.href} className="btn btn-secondario px-6">
               {ctaMenu.etichetta}
             </Link>
           </div>
         </div>
-      </div>
 
-      <a
-        href="#menu"
-        aria-label="Scorri al menu"
-        className="absolute bottom-6 left-1/2 z-10 grid size-11 -translate-x-1/2 place-items-center border-2 border-current text-su-banda transition-colors hover:border-accento hover:bg-accento hover:text-accento-contrasto"
-      >
-        <CaretDown size={22} aria-hidden="true" />
-      </a>
+        <div className="relative aspect-[4/3] overflow-hidden border border-linea bg-superficie lg:aspect-auto lg:min-h-[72vh]">
+          <Image
+            src={immagini.hero.src}
+            alt={immagini.hero.alt}
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 45vw"
+            className="object-cover"
+          />
+          <div aria-hidden="true" className="sovrapposizione-hero absolute inset-0" />
+          <p className="absolute bottom-0 left-0 bg-[var(--accento)] px-4 py-3 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-white">
+            {ristorante.monogramma} — {ristorante.eyebrow}
+          </p>
+        </div>
+      </div>
     </section>
   );
 }

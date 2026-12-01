@@ -1,12 +1,13 @@
 import { Phone } from "@phosphor-icons/react/ssr";
 import { ctaPrenota } from "@/lib/navigazione";
 
-type Variante = "primario" | "secondario" | "su-banda";
+type Variante = "primario" | "secondario" | "su-banda" | "su-accento";
 
 const classiVariante: Record<Variante, string> = {
   primario: "btn-primario",
   secondario: "btn-secondario",
   "su-banda": "btn-secondario btn-su-banda",
+  "su-accento": "btn-su-accento",
 };
 
 type Props = {
@@ -21,7 +22,7 @@ export function CtaPrenota({ variante = "primario", classe = "" }: Props) {
       href={ctaPrenota.href}
       className={`btn ${classiVariante[variante]} ${classe}`}
     >
-      <Phone size={18} weight="bold" aria-hidden="true" />
+      <Phone size={17} weight="bold" aria-hidden="true" />
       {ctaPrenota.etichetta}
     </a>
   );

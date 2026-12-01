@@ -1,20 +1,19 @@
 import type { Metadata } from "next";
-import { Karla, Playfair_Display_SC } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ristorante } from "@/content/ristorante";
 
-// Playfair Display SC: titoli small-caps da menu editoriale (solo 400/700 disponibili).
-const display = Playfair_Display_SC({
-  variable: "--font-display",
-  weight: ["400", "700"],
+// Sans display e corpo: Geist. Etichette, numeri e prezzi: Geist Mono.
+const sans = Geist({
+  variable: "--font-geist",
   subsets: ["latin"],
   display: "swap",
 });
 
-const corpo = Karla({
-  variable: "--font-body",
+const mono = Geist_Mono({
+  variable: "--font-geist-mono",
   subsets: ["latin"],
   display: "swap",
 });
@@ -31,12 +30,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="it"
-      className={`${display.variable} ${corpo.variable} h-full antialiased`}
+      className={`${sans.variable} ${mono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-sfondo text-inchiostro">
         <a
           href="#contenuto"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-accento focus:px-4 focus:py-3 focus:text-accento-contrasto"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-[var(--accento)] focus:px-4 focus:py-3 focus:text-white"
         >
           Salta al contenuto
         </a>

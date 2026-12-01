@@ -29,8 +29,8 @@ export function Header() {
   }, [aperto]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-linea bg-sfondo/95 backdrop-blur-sm">
-      <div className="contenitore flex h-[72px] items-center justify-between gap-6">
+    <header className="sticky top-0 z-50 border-t-[3px] border-t-[var(--accento)] border-b border-linea bg-sfondo">
+      <div className="contenitore flex h-16 items-center justify-between gap-6">
         <Link
           href="/"
           className="flex shrink-0 items-center gap-3"
@@ -38,24 +38,24 @@ export function Header() {
         >
           <span
             aria-hidden="true"
-            className="grid size-10 place-items-center border border-accento font-display text-sm font-semibold text-accento-testo"
+            className="grid size-8 place-items-center bg-[var(--accento)] font-mono text-xs font-semibold text-white"
           >
             {ristorante.monogramma}
           </span>
-          <span className="font-display text-lg font-semibold tracking-tight">
+          <span className="font-display text-lg font-semibold tracking-[-0.04em]">
             {ristorante.nome}
           </span>
         </Link>
 
         <nav
           aria-label="Navigazione principale"
-          className="hidden items-center gap-8 lg:flex"
+          className="hidden items-center gap-7 lg:flex"
         >
           {navigazione.map((voce) => (
             <Link
               key={voce.href}
               href={voce.href}
-              className="text-sm font-medium text-muted transition-colors hover:text-accento-testo"
+              className="font-mono text-[0.7rem] font-medium uppercase tracking-[0.12em] text-muted transition-colors hover:text-[var(--accento)]"
             >
               {voce.etichetta}
             </Link>
@@ -63,7 +63,7 @@ export function Header() {
         </nav>
 
         <div className="hidden lg:block">
-          <CtaPrenota classe="px-5" />
+          <CtaPrenota classe="px-4" />
         </div>
 
         <button
@@ -72,12 +72,12 @@ export function Header() {
           aria-expanded={aperto}
           aria-controls="menu-mobile"
           onClick={() => setAperto((valore) => !valore)}
-          className="grid size-11 place-items-center border border-linea lg:hidden"
+          className="grid size-10 place-items-center border border-linea transition-colors hover:bg-superficie lg:hidden"
         >
           {aperto ? (
-            <X size={22} aria-hidden="true" />
+            <X size={20} aria-hidden="true" />
           ) : (
-            <List size={22} aria-hidden="true" />
+            <List size={20} aria-hidden="true" />
           )}
           <span className="sr-only">
             {aperto ? "Chiudi il menu" : "Apri il menu"}
@@ -89,7 +89,7 @@ export function Header() {
         <div
           id="menu-mobile"
           ref={pannello}
-          className="border-t border-linea bg-sfondo px-5 pb-6 pt-4 lg:hidden"
+          className="border-t border-linea bg-sfondo px-5 pb-6 pt-3 lg:hidden"
         >
           <nav aria-label="Navigazione mobile" className="flex flex-col">
             {navigazione.map((voce) => (
@@ -97,8 +97,9 @@ export function Header() {
                 key={voce.href}
                 href={voce.href}
                 onClick={() => setAperto(false)}
-                className="border-b border-linea py-3 font-display text-xl"
+                className="flex items-center gap-3 border-b border-linea py-3 font-mono text-xs uppercase tracking-[0.14em]"
               >
+                <span aria-hidden="true" className="size-2 bg-[var(--accento)]" />
                 {voce.etichetta}
               </Link>
             ))}

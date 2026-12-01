@@ -1,24 +1,25 @@
-/* Tema del modello: Brutalism editoriale — Mattone / Oliva, solo chiaro.
-   Direzione ui-ux-pro-max (variance 8, motion 2, density 3), calibrata con design-taste-frontend:
-   un solo accento (mattone #DC2626), secondo colore oliva profondo #3F6212
-   invece dell'oro/brass, fondo carta neutra e inchiostro vinaccia.
+/* Tema del modello: editorial grafico — Bianco / Nero / Cobalto, solo chiaro.
+   Redesign completo del 2026-12-01: l'utente ha scelto la direzione "cobalto su bianco"
+   tra quattro proposte. Applicata la skill design-taste-frontend: un solo accento
+   (#1D4ED8), neutrali freddi, sans display (Geist) + mono (Geist Mono),
+   nessun tono caldo: via oro, oliva, rosso e carta vinaccia.
+   Dials: variance 7 / motion 3 / density 3. Forme: solo spigoli vivi (radius 0).
    Su richiesta dell'utente non esiste variante dark: il sito resta chiaro sempre.
    Per cambiare cliente: modificare qui i token, non i componenti. */
 
 :root {
   color-scheme: light;
-  --sfondo: #fbfbf7;
-  --superficie: #ffffff;
-  --inchiostro: #3f1414;
-  --testo-secondario: #6b4a4a;
-  --sfondo-oliva: #f3f6ec;
-  --linea: #3f6212;
-  --accento: #dc2626;
-  --accento-scuro: #b91c1c;
+  --sfondo: #ffffff;
+  --superficie: #f4f6fa;
+  --inchiostro: #101828;
+  --testo-secondario: #475467;
+  --linea: #d0d5dd;
+  --accento: #1d4ed8;
+  --accento-scuro: #1e40af;
+  --accento-tenue: #eef2ff;
   --accento-contrasto: #ffffff;
-  --accento-testo: #3f6212;
-  --banda-scura: #3f6212;
-  --testo-su-banda: #fbfbf7;
-  --muted-su-banda: #e4edd2;
-  --ombra-dura: #dc2626;
+  --accento-testo: #1d4ed8;
+  --banda-scura: #101828;
+  --testo-su-banda: #ffffff;
+  --muted-su-banda: #c4cbd8;
 }

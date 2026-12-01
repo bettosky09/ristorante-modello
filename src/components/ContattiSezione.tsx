@@ -2,81 +2,72 @@ import { Clock, Envelope, Phone } from "@phosphor-icons/react/ssr";
 import { ristorante } from "@/content/ristorante";
 import { CtaPrenota } from "./CtaPrenota";
 
-/** Soli recapiti e orari: la posizione geografica sta in DoveSiamoSezione. */
+/** Blocco cobalto pieno: unico momento di colore della pagina. Solo recapiti e orari. */
 export function ContattiSezione() {
   return (
-    <section id="contatti" className="bg-[var(--sfondo-oliva)] py-20 md:py-28">
-      <div className="contenitore">
-        <div className="grid gap-12 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)]">
-          <div>
-            <h2 className="font-display text-4xl leading-tight tracking-tight md:text-5xl">
-              Contatti
-            </h2>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-muted">
-              Chiamaci per prenotare, scrivici per qualunque domanda.
-              Risponderemo nel più breve tempo possibile.
-            </p>
+    <section id="contatti" className="bg-[var(--accento)] text-white">
+      <div className="contenitore py-20 md:py-28">
+        <h2 className="font-display text-5xl font-semibold tracking-[-0.05em] md:text-7xl">
+          Contatti
+        </h2>
+        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/90">
+          Chiamaci per prenotare, scrivici per qualunque domanda. Risponderemo
+          nel più breve tempo possibile.
+        </p>
 
-            <div className="mt-10 grid gap-4 text-base">
-              <p className="flex items-start gap-3">
-                <Phone size={20} className="mt-0.5 shrink-0 text-accento-testo" aria-hidden="true" />
-                <span>
-                  <span className="block text-xs font-semibold uppercase tracking-widest text-muted">
-                    Telefono
-                  </span>
-                  <a
-                    href={ristorante.telefonoHref}
-                    className="font-display text-xl underline underline-offset-4"
-                  >
-                    {ristorante.telefono}
-                  </a>
-                </span>
-              </p>
-              <p className="flex items-start gap-3">
-                <Envelope size={20} className="mt-0.5 shrink-0 text-accento-testo" aria-hidden="true" />
-                <span>
-                  <span className="block text-xs font-semibold uppercase tracking-widest text-muted">
-                    Email
-                  </span>
-                  <a
-                    href={`mailto:${ristorante.email}`}
-                    className="font-display text-xl underline underline-offset-4"
-                  >
-                    {ristorante.email}
-                  </a>
-                </span>
-              </p>
+        <div className="mt-12 grid gap-12 border-t border-white/30 pt-10 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <div className="space-y-8">
+              <div>
+                <p className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white/90">
+                  <Phone size={15} aria-hidden="true" /> Telefono
+                </p>
+                <a
+                  href={ristorante.telefonoHref}
+                  className="mt-2 inline-block font-display text-3xl font-semibold tracking-tight underline decoration-white/40 underline-offset-8 hover:decoration-white md:text-4xl"
+                >
+                  {ristorante.telefono}
+                </a>
+              </div>
+              <div>
+                <p className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white/90">
+                  <Envelope size={15} aria-hidden="true" /> Email
+                </p>
+                <a
+                  href={`mailto:${ristorante.email}`}
+                  className="mt-2 inline-block font-display text-3xl font-semibold tracking-tight underline decoration-white/40 underline-offset-8 hover:decoration-white md:text-4xl"
+                >
+                  {ristorante.email}
+                </a>
+              </div>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-3">
-              <CtaPrenota classe="px-6" />
+            <div className="mt-10 flex flex-wrap items-center gap-5">
+              <CtaPrenota variante="su-accento" classe="px-6" />
               <a
                 href={`mailto:${ristorante.email}`}
-                className="btn btn-secondario px-6 text-inchiostro"
+                className="font-mono text-xs uppercase tracking-[0.12em] underline decoration-white/40 underline-offset-4 hover:decoration-white"
               >
-                <Envelope size={18} aria-hidden="true" />
                 Scrivici
               </a>
             </div>
           </div>
 
-          <div className="border-t border-linea pt-6 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
-            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-muted">
-              <Clock size={16} aria-hidden="true" /> Orari
+          <div>
+            <p className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white/90">
+              <Clock size={15} aria-hidden="true" /> Orari di apertura
             </p>
-            <table className="mt-3 w-full text-sm">
+            <table className="mt-4 w-full text-sm">
               <caption className="sr-only">Orari di apertura</caption>
               <tbody>
                 {ristorante.orari.map((orario) => (
-                  <tr key={orario.giorni} className="border-b border-linea/70">
-                    <th scope="row" className="py-2 text-left font-medium">
+                  <tr key={orario.giorni} className="border-b border-white/30">
+                    <th scope="row" className="py-3 text-left font-medium">
                       {orario.giorni}
                     </th>
-                    <td className="py-2 text-right text-muted">
+                    <td className="py-3 text-right text-white/90">
                       {orario.chiuso ? (
-                        <span className="font-semibold text-accento-testo">
-                          Chiuso
-                        </span>
+                        <span className="font-semibold">Chiuso</span>
                       ) : (
                         <>
                           {orario.pranzo}
@@ -88,7 +79,7 @@ export function ContattiSezione() {
                 ))}
               </tbody>
             </table>
-            <p className="mt-4 text-sm font-medium text-accento-testo">
+            <p className="mt-5 font-mono text-xs font-semibold uppercase tracking-[0.1em]">
               {ristorante.notaOrari}
             </p>
           </div>
