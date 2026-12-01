@@ -125,7 +125,7 @@ body {
 }
 
 .occhiello {
-  border-left: 3px solid var(--accento);
+  border-left: 3px solid var(--accento-testo);
   padding-left: 0.65rem;
   font-size: 0.7rem;
   font-weight: 700;

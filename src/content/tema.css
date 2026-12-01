@@ -11,13 +11,14 @@
   --superficie: #ffffff;
   --inchiostro: #3f1414;
   --testo-secondario: #6b4a4a;
-  --linea: #dc2626;
+  --sfondo-oliva: #f3f6ec;
+  --linea: #3f6212;
   --accento: #dc2626;
   --accento-scuro: #b91c1c;
   --accento-contrasto: #ffffff;
   --accento-testo: #3f6212;
-  --banda-scura: #3f1414;
+  --banda-scura: #3f6212;
   --testo-su-banda: #fbfbf7;
-  --muted-su-banda: #e7c9c9;
+  --muted-su-banda: #e4edd2;
   --ombra-dura: #dc2626;
 }

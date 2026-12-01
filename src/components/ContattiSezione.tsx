@@ -5,7 +5,7 @@ import { CtaPrenota } from "./CtaPrenota";
 /** Soli recapiti e orari: la posizione geografica sta in DoveSiamoSezione. */
 export function ContattiSezione() {
   return (
-    <section id="contatti" className="bg-superficie py-20 md:py-28">
+    <section id="contatti" className="bg-[var(--sfondo-oliva)] py-20 md:py-28">
       <div className="contenitore">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)]">
           <div>
