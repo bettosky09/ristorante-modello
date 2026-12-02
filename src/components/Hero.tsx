@@ -25,8 +25,8 @@ export function Hero() {
         className="sovrapposizione-hero absolute inset-0"
       />
 
-      <div className="contenitore relative z-10 pb-14 pt-32 md:pb-20 md:pt-36">
-        <div className="mx-auto max-w-3xl text-center">
+      <div className="contenitore relative z-10 pb-20 pt-32 md:pb-28 md:pt-36">
+        <div className="max-w-3xl">
           <p className="font-body text-[0.72rem] font-semibold tracking-[0.18em] text-[var(--sfondo)]/85 uppercase">
             <span
               aria-hidden="true"
@@ -35,15 +35,15 @@ export function Hero() {
             {ristorante.eyebrow}
           </p>
 
-          <h1 className="mt-5 font-display text-[clamp(2.9rem,7vw,5.8rem)] leading-[0.98] tracking-[-0.03em] text-[var(--sfondo)] [text-shadow:0_2px_24px_rgba(36,28,21,0.35)]">
+          <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.9rem,7vw,5.8rem)] leading-[0.98] tracking-[-0.03em] text-[var(--sfondo)] [text-shadow:0_2px_24px_rgba(36,28,21,0.35)]">
             {ristorante.titoloHero}
           </h1>
 
-          <p className="mx-auto mt-6 max-w-2xl font-body text-base leading-relaxed text-[var(--sfondo)]/88 md:text-[1.15rem] [text-shadow:0_1px_12px_rgba(36,28,21,0.28)]">
+          <p className="mt-6 max-w-2xl font-body text-base leading-relaxed text-[var(--sfondo)]/88 md:text-[1.15rem] [text-shadow:0_1px_12px_rgba(36,28,21,0.28)]">
             {ristorante.sottotitoloHero}
           </p>
 
-          <div className="mt-9 flex flex-wrap justify-center gap-3">
+          <div className="mt-9 flex flex-wrap gap-3">
             <CtaPrenota classe="px-6" />
             <Link href={ctaMenu.href} className="btn btn-su-banda px-6">
               {ctaMenu.etichetta}
