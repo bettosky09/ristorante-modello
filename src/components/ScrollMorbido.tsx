@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const DURATA_MS = 1100;
+const DURATA_MS = 1800;
 
 function easeInOutCubic(t: number) {
   return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
