@@ -5,7 +5,7 @@ import { CtaPrenota } from "./CtaPrenota";
 /** Recapiti e orari in una fascia espresso: calda, non pubblicitaria. */
 export function ContattiSezione() {
   return (
-    <section id="contatti" className="bg-[var(--banda-scura)] text-[var(--testo-su-banda)]">
+    <section id="contatti" className="bg-[var(--banda-contatti)] text-[var(--testo-su-banda)]">
       <div className="contenitore py-20 md:py-28">
         <h2 className="font-display text-5xl leading-tight md:text-6xl">
           Contatti
