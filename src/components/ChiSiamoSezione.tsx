@@ -13,7 +13,7 @@ export function ChiSiamoSezione({ id, titolo }: Props) {
   const { storia } = ristorante;
 
   return (
-    <section id={id} className="border-t border-linea bg-sfondo py-20 md:py-28">
+    <section id={id} className="border-y border-linea bg-sfondo py-20 md:py-28">
       <div className="contenitore grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
         <div>
           <h2 className="font-display text-4xl leading-tight md:text-5xl">
