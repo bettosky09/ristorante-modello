@@ -16,8 +16,7 @@ export function ChiSiamoSezione({ id, titolo }: Props) {
     <section id={id} className="border-y border-linea bg-sfondo py-20 md:py-28">
       <div className="contenitore grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
         <div>
-          <p className="occhiello">01 / Chi siamo</p>
-          <h2 className="mt-4 font-display text-5xl leading-tight md:text-6xl">
+          <h2 className="font-display text-4xl leading-tight md:text-5xl">
             {titolo ?? storia.titolo}
           </h2>
           <div className="mt-8 max-w-2xl space-y-5 font-body text-base leading-relaxed text-muted">

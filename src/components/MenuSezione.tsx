@@ -39,8 +39,7 @@ export function MenuSezione() {
     <section id="menu" className="border-b border-linea bg-[var(--sfondo-alt)] py-20 md:py-28">
       <div className="contenitore">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="occhiello justify-center">02 / Carta</p>
-          <h2 className="mt-4 font-display text-5xl leading-tight md:text-6xl">
+          <h2 className="font-display text-5xl leading-tight md:text-6xl">
             Il menu
           </h2>
           <p className="mt-3 font-body text-sm italic text-muted">
