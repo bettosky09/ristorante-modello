@@ -27,6 +27,32 @@ export const immagini = {
     src: `${base}/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85`,
     alt: "Tavolo apparecchiato pronto per gli ospiti",
   },
+  categorie: {
+    Antipasti: {
+      src: `${base}/photo-1541529086526-db283c563270?auto=format&fit=crop&w=1200&q=85`,
+      alt: "Antipasti misti serviti su un tagliere in legno",
+    },
+    Primi: {
+      src: `${base}/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=85`,
+      alt: "Piatto di pasta fresca con condimento",
+    },
+    Secondi: {
+      src: `${base}/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=85`,
+      alt: "Secondo piatto di carne servito con contorno",
+    },
+    Dolci: {
+      src: `${base}/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1200&q=85`,
+      alt: "Dolce al cucchiaio servito al tavolo",
+    },
+    "Carta dei vini e bevande": {
+      src: `${base}/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=85`,
+      alt: "Calici di vino su un tavolo di ristorante",
+    },
+    "Menu degustazione e pranzo": {
+      src: `${base}/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85`,
+      alt: "Tavolo apparecchiato per un menu degustazione",
+    },
+  },
 } as const;
 
 /** Crediti: fotografie Unsplash, uso gratuito secondo la licenza Unsplash. */
