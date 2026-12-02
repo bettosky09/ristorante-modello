@@ -14,22 +14,7 @@ export function ChiSiamoSezione({ id, titolo }: Props) {
 
   return (
     <section id={id} className="border-t border-linea bg-sfondo py-20 md:py-28">
-      <div className="contenitore">
-        <div className="relative aspect-[16/10] overflow-hidden rounded-[24px] border border-linea bg-superficie shadow-[0_16px_44px_rgba(51,41,31,0.1)] md:aspect-[16/6]">
-          <Image
-            src={immagini.tavolo.src}
-            alt={immagini.tavolo.alt}
-            fill
-            sizes="100vw"
-            className="object-cover"
-          />
-          <span className="absolute right-5 bottom-5 rounded-full bg-[var(--sfondo)] px-4 py-2 font-body text-xs font-semibold text-inchiostro">
-            {ristorante.monogramma} — La nostra storia
-          </span>
-        </div>
-      </div>
-
-      <div className="contenitore mt-14 grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
+      <div className="contenitore grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
         <div>
           <h2 className="font-display text-4xl leading-tight md:text-5xl">
             {titolo ?? storia.titolo}
