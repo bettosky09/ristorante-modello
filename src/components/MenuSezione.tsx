@@ -36,7 +36,7 @@ function Voce({ voce }: { voce: VoiceMenu }) {
 /** Menu in griglia: ogni categoria ha la sua foto, così la sezione resta leggibile. */
 export function MenuSezione() {
   return (
-    <section id="menu" className="border-b border-linea bg-sfondo py-20 md:py-28">
+    <section id="menu" className="border-b border-linea bg-[var(--sfondo-alt)] py-20 md:py-28">
       <div className="contenitore">
         <div className="mx-auto max-w-3xl text-center">
           <p className="occhiello justify-center">02 / Carta</p>
