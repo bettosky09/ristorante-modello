@@ -35,22 +35,13 @@ export function ChiSiamoSezione({ id, titolo }: Props) {
           </div>
         </div>
 
-        <div className="grid gap-5 self-start sm:grid-cols-2 lg:grid-cols-1">
+        <div className="self-start">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[20px] border border-linea bg-superficie shadow-[0_12px_30px_rgba(51,41,31,0.08)]">
             <Image
               src={immagini.cucina.src}
               alt={immagini.cucina.alt}
               fill
-              sizes="(max-width: 1024px) 50vw, 38vw"
-              className="object-cover"
-            />
-          </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] border border-linea bg-superficie shadow-[0_12px_30px_rgba(51,41,31,0.08)] lg:ml-12">
-            <Image
-              src={immagini.sala.src}
-              alt={immagini.sala.alt}
-              fill
-              sizes="(max-width: 1024px) 50vw, 34vw"
+              sizes="(max-width: 1024px) 100vw, 38vw"
               className="object-cover"
             />
           </div>
