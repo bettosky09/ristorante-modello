@@ -3,6 +3,7 @@ import { Fraunces, Karla } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { ScrollMorbido } from "@/components/ScrollMorbido";
 import { ristorante } from "@/content/ristorante";
 
 // Fraunces: serif morbida per i titoli. Karla: sans humanist per il testo.
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Salta al contenuto
         </a>
+        <ScrollMorbido />
         <Header />
         <main id="contenuto" className="flex-1">
           {children}
