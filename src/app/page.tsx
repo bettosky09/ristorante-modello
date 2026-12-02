@@ -7,16 +7,16 @@ import { ChiSiamoSezione } from "@/components/ChiSiamoSezione";
 /**
  * Home = unica pagina del sito. Ogni link punta a una sezione con id,
  * così la navigazione avviene tramite scroll.
- * Ordine: Hero → Menu → Contatti → Dove siamo → Chi siamo → Footer.
+ * Ordine: Hero → Chi siamo → Menu → Contatti → Dove siamo → Footer.
  */
 export default function HomePage() {
   return (
     <>
       <Hero />
+      <ChiSiamoSezione id="chi-siamo" />
       <MenuSezione />
       <ContattiSezione />
       <DoveSiamoSezione />
-      <ChiSiamoSezione id="chi-siamo" />
     </>
   );
 }

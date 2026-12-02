@@ -9,10 +9,10 @@ Sito vetrina riutilizzabile per ristoranti. **Contenuti e presentazione sono sep
 La home è l’unica pagina del sito: ogni link punta a una sezione con id e fa scorrere la pagina, senza aprire pagine dedicate. Ordine:
 
 1. Hero a tutto schermo con foto del ristorante e due CTA (`Prenota un tavolo` → telefono, `Vedi il Menu` → `/#menu`);
-2. Menu (`#menu`);
-3. Contatti (`#contatti`): telefono, email e orari;
-4. Dove siamo (`#dove-siamo`): indirizzo, mappa, parcheggio e mezzi pubblici;
-5. Chi siamo (`#chi-siamo`);
+2. Chi siamo (`#chi-siamo`);
+3. Menu (`#menu`);
+4. Contatti (`#contatti`): telefono, email e orari;
+5. Dove siamo (`#dove-siamo`): indirizzo, mappa, parcheggio e mezzi pubblici;
 6. Footer.
 
 Non esistono pagine `/menu`, `/contatti` o `/chi-siamo`: header e footer usano solo gli anchor della home.
