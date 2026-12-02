@@ -12,7 +12,8 @@ export function DoveSiamoSezione() {
   return (
     <section id="dove-siamo" className="bg-sfondo py-20 md:py-28">
       <div className="contenitore">
-        <h2 className="font-display text-5xl leading-tight md:text-6xl">
+        <p className="occhiello">04 / Dove siamo</p>
+        <h2 className="mt-4 font-display text-5xl leading-tight md:text-6xl">
           Dove siamo
         </h2>
         <p className="mt-5 max-w-2xl font-body text-lg leading-relaxed text-muted">
