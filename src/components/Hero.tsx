@@ -5,7 +5,7 @@ import { immagini } from "@/content/immagini";
 import { ctaMenu } from "@/lib/navigazione";
 import { CtaPrenota } from "./CtaPrenota";
 
-/** Hero a tutto schermo: la foto copre la viewport, il pannello crema la sovrappone. */
+/** Hero a tutto schermo: foto edge-to-edge, testo direttamente sull'immagine. */
 export function Hero() {
   return (
     <section
@@ -18,35 +18,41 @@ export function Hero() {
         fill
         priority
         sizes="100vw"
-        className="object-cover"
+        className="object-cover object-center"
       />
       <div
         aria-hidden="true"
         className="sovrapposizione-hero absolute inset-0"
       />
-      <p className="absolute top-24 right-5 z-10 rounded-full bg-[var(--sfondo)] px-4 py-2 font-body text-[0.7rem] font-semibold tracking-[0.08em] text-inchiostro md:top-auto md:right-8 md:bottom-8">
-        {ristorante.monogramma} — {ristorante.eyebrow}
-      </p>
 
-      <div className="contenitore relative z-10 pb-12 pt-28 md:pb-16">
-        <div className="max-w-xl rounded-[20px] border border-white/30 bg-sfondo/95 p-7 shadow-[0_18px_45px_rgba(51,41,31,0.18)] backdrop-blur-sm md:p-10">
-          <p className="occhiello">{ristorante.eyebrow}</p>
-          <h1 className="mt-4 font-display text-[clamp(2.6rem,5.4vw,4.5rem)] leading-[1.06] tracking-[-0.02em]">
+      <div className="contenitore relative z-10 pb-14 pt-32 md:pb-20 md:pt-36">
+        <div className="max-w-3xl">
+          <p className="font-body text-[0.72rem] font-semibold tracking-[0.18em] text-[var(--sfondo)]/85 uppercase">
+            <span
+              aria-hidden="true"
+              className="mr-3 inline-block h-px w-8 align-middle bg-[var(--sfondo)]/70"
+            />
+            {ristorante.eyebrow}
+          </p>
+
+          <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.9rem,7vw,5.8rem)] leading-[0.98] tracking-[-0.03em] text-[var(--sfondo)] [text-shadow:0_2px_24px_rgba(36,28,21,0.35)]">
             {ristorante.titoloHero}
           </h1>
-          <div
-            aria-hidden="true"
-            className="mt-6 h-px w-16 bg-[var(--accento)]"
-          />
-          <p className="mt-5 max-w-lg font-body text-base leading-relaxed text-muted md:text-lg">
+
+          <p className="mt-6 max-w-2xl font-body text-base leading-relaxed text-[var(--sfondo)]/88 md:text-[1.15rem] [text-shadow:0_1px_12px_rgba(36,28,21,0.28)]">
             {ristorante.sottotitoloHero}
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
+
+          <div className="mt-9 flex flex-wrap gap-3">
             <CtaPrenota classe="px-6" />
-            <Link href={ctaMenu.href} className="btn btn-secondario px-6">
+            <Link href={ctaMenu.href} className="btn btn-su-banda px-6">
               {ctaMenu.etichetta}
             </Link>
           </div>
+
+          <p className="mt-8 font-body text-[0.7rem] font-semibold tracking-[0.14em] text-[var(--sfondo)]/72 uppercase">
+            {ristorante.monogramma} — {ristorante.eyebrow}
+          </p>
         </div>
       </div>
     </section>

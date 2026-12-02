@@ -161,8 +161,8 @@ body {
 
 .sovrapposizione-hero {
   background:
-    linear-gradient(0deg, rgb(51 41 31 / 52%) 0%, rgb(51 41 31 / 0%) 48%),
-    linear-gradient(90deg, rgb(51 41 31 / 42%) 0%, rgb(51 41 31 / 0%) 72%);
+    linear-gradient(0deg, rgb(36 28 21 / 72%) 0%, rgb(36 28 21 / 18%) 42%, rgb(36 28 21 / 8%) 100%),
+    linear-gradient(90deg, rgb(36 28 21 / 58%) 0%, rgb(36 28 21 / 24%) 38%, rgb(36 28 21 / 0%) 72%);
 }
 
 .numero {
