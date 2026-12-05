@@ -7,7 +7,7 @@ export function ContattiSezione() {
   return (
     <section id="contatti" className="bg-[var(--banda-contatti)] text-[var(--testo-su-banda)]">
       <div className="contenitore py-20 md:py-28">
-        <h2 className="font-display text-5xl leading-tight md:text-6xl">
+        <h2 data-rivela="titolo" className="font-display text-5xl leading-tight md:text-6xl">
           Contatti
         </h2>
         <p className="mt-5 max-w-2xl font-body text-lg leading-relaxed text-[var(--muted-su-banda)]">

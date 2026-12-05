@@ -39,7 +39,7 @@ export function MenuSezione() {
     <section id="menu" className="border-b border-linea bg-[var(--sfondo-alt)] py-20 md:py-28">
       <div className="contenitore">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="font-display text-5xl leading-tight md:text-6xl">
+          <h2 data-rivela="titolo" className="font-display text-5xl leading-tight md:text-6xl">
             Il menu
           </h2>
           <p className="mt-3 font-body text-sm italic text-muted">
@@ -59,7 +59,7 @@ export function MenuSezione() {
             return (
               <article key={categoria.nome} className="pannello overflow-hidden">
                 {foto ? (
-                  <div data-rivela="foto" className="relative aspect-[16/9] overflow-hidden border-b border-linea">
+                  <div className="relative aspect-[16/9] border-b border-linea">
                     <Image
                       src={foto.src}
                       alt={foto.alt}

@@ -16,7 +16,7 @@ export function ChiSiamoSezione({ id, titolo }: Props) {
     <section id={id} className="border-y border-linea bg-sfondo py-20 md:py-28">
       <div className="contenitore grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
         <div>
-          <h2 className="font-display text-4xl leading-tight md:text-5xl">
+          <h2 data-rivela="titolo" className="font-display text-4xl leading-tight md:text-5xl">
             {titolo ?? storia.titolo}
           </h2>
           <div className="mt-8 max-w-2xl space-y-5 font-body text-base leading-relaxed text-muted">
@@ -36,7 +36,7 @@ export function ChiSiamoSezione({ id, titolo }: Props) {
         </div>
 
         <div className="self-start">
-          <div data-rivela="foto" className="relative aspect-[4/5] overflow-hidden rounded-[20px] border border-linea bg-superficie shadow-[0_12px_30px_rgba(51,41,31,0.08)]">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[20px] border border-linea bg-superficie shadow-[0_12px_30px_rgba(51,41,31,0.08)]">
             <Image
               src={immagini.cucina.src}
               alt={immagini.cucina.alt}
