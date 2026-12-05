@@ -59,7 +59,7 @@ export function MenuSezione() {
             return (
               <article key={categoria.nome} className="pannello overflow-hidden">
                 {foto ? (
-                  <div className="relative aspect-[16/9] border-b border-linea">
+                  <div data-rivela="foto" className="relative aspect-[16/9] overflow-hidden border-b border-linea">
                     <Image
                       src={foto.src}
                       alt={foto.alt}

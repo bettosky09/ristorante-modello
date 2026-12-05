@@ -36,7 +36,7 @@ export function ChiSiamoSezione({ id, titolo }: Props) {
         </div>
 
         <div className="self-start">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[20px] border border-linea bg-superficie shadow-[0_12px_30px_rgba(51,41,31,0.08)]">
+          <div data-rivela="foto" className="relative aspect-[4/5] overflow-hidden rounded-[20px] border border-linea bg-superficie shadow-[0_12px_30px_rgba(51,41,31,0.08)]">
             <Image
               src={immagini.cucina.src}
               alt={immagini.cucina.alt}
