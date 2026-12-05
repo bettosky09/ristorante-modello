@@ -51,7 +51,7 @@ export function MenuSezione() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-8 lg:grid-cols-2">
+        <div className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {menu.map((categoria, indice) => {
             const foto =
               immagini.categorie[categoria.nome as keyof typeof immagini.categorie];
@@ -64,7 +64,7 @@ export function MenuSezione() {
                       src={foto.src}
                       alt={foto.alt}
                       fill
-                      sizes="(max-width: 1024px) 100vw, 45vw"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover"
                     />
                     <div
