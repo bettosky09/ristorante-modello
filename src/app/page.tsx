@@ -1,4 +1,5 @@
 import { Hero } from "@/components/Hero";
+import { Marquee } from "@/components/Marquee";
 import { MenuSezione } from "@/components/MenuSezione";
 import { ContattiSezione } from "@/components/ContattiSezione";
 import { DoveSiamoSezione } from "@/components/DoveSiamoSezione";
@@ -13,6 +14,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <Marquee />
       <ChiSiamoSezione id="chi-siamo" />
       <MenuSezione />
       <ContattiSezione />
