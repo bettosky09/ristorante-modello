@@ -37,11 +37,6 @@ export const ristorante = {
     titolo: "Mappa: Ristorante Modello, Via Esempio 12, Milano",
   },
 
-  parcheggio:
-    "Parcheggio coperto in Via Verdi 4, a 3 minuti a piedi. In alternativa, stalli gratuiti su Via Esempio dopo le 20:00.",
-  trasporti:
-    "Fermata tram 1 e 9 “Duomo” a 200 m; metropolitana M1, uscita Centro, a 350 m.",
-
   orari: [
     { giorni: "Martedì – Venerdì", pranzo: "12:00 – 14:30", cena: "19:00 – 22:30" },
     { giorni: "Sabato", pranzo: "12:00 – 15:00", cena: "19:00 – 23:00" },

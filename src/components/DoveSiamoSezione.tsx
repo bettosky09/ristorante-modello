@@ -1,9 +1,4 @@
-import {
-  ArrowSquareOut,
-  Car,
-  MapPin,
-  Tram,
-} from "@phosphor-icons/react/ssr";
+import { ArrowSquareOut, MapPin } from "@phosphor-icons/react/ssr";
 import { ristorante } from "@/content/ristorante";
 import { CtaPrenota } from "./CtaPrenota";
 
@@ -16,8 +11,7 @@ export function DoveSiamoSezione() {
           Dove siamo
         </h2>
         <p className="mt-5 max-w-2xl font-body text-lg leading-relaxed text-muted">
-          Dal telefono, la mappa apre direttamente il navigatore. Qui trovi
-          indirizzo, parcheggio e fermate dei mezzi pubblici.
+          Dal telefono, la mappa apre direttamente il navigatore.
         </p>
 
         <div className="mt-12 grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
@@ -39,31 +33,6 @@ export function DoveSiamoSezione() {
               Apri le indicazioni
               <ArrowSquareOut size={15} aria-hidden="true" />
             </a>
-
-            <div className="mt-10 space-y-6 border-t border-linea pt-6 font-body text-sm leading-relaxed">
-              <p className="flex gap-3">
-                <Car size={18} className="mt-0.5 shrink-0" aria-hidden="true" />
-                <span>
-                  <span className="font-semibold text-[var(--accento)]">
-                    Parcheggio
-                  </span>
-                  <span className="mt-1 block text-muted">
-                    {ristorante.parcheggio}
-                  </span>
-                </span>
-              </p>
-              <p className="flex gap-3">
-                <Tram size={18} className="mt-0.5 shrink-0" aria-hidden="true" />
-                <span>
-                  <span className="font-semibold text-[var(--accento)]">
-                    Mezzi pubblici
-                  </span>
-                  <span className="mt-1 block text-muted">
-                    {ristorante.trasporti}
-                  </span>
-                </span>
-              </p>
-            </div>
 
             <div className="mt-10">
               <CtaPrenota classe="px-6" />
