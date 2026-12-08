@@ -204,6 +204,21 @@ body {
   box-shadow: 0 12px 34px rgb(51 41 31 / 6%);
 }
 
+/* Zoom discreto della fotografia al passaggio del cursore. */
+.foto-zoom {
+  overflow: hidden;
+}
+
+.foto-zoom > img {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.foto-zoom:hover > img,
+.foto-zoom:focus-within > img {
+  transform: scale(1.04);
+}
+
 .riquadro-mappa {
   border: 1px solid var(--linea);
   border-radius: 20px;
@@ -320,5 +335,15 @@ body {
     transform: none;
     transition: none;
     will-change: auto;
+  }
+
+  .foto-zoom > img {
+    transition: none;
+    will-change: auto;
+  }
+
+  .foto-zoom:hover > img,
+  .foto-zoom:focus-within > img {
+    transform: none;
   }
 }

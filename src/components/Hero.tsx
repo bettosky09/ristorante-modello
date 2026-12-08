@@ -10,7 +10,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative isolate flex min-h-[100dvh] items-end overflow-hidden bg-[var(--banda-scura)]"
+      className="foto-zoom relative isolate flex min-h-[100dvh] items-end overflow-hidden bg-[var(--banda-scura)]"
     >
       <Image
         src={immagini.hero.src}
